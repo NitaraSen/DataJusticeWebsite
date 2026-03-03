@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="courses.css" />
+    <title>Document</title>
+    <link rel="icon" type="image/png" href="http://example.com/myicon.png" />
+  </head>
+  <body>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="../AboutUs/aboutus.html">About Us</a></li>
+        <li><a href="../courses/courses.html">Coursework</a></li>
+        <li><a href="../events/events.html">Events</a></li>
+        <li><a href="../projects/projects.html">Projects</a></li>
+      </ul>
+    </nav>
+    <main aria-label="Courses Page">
+      <h1>Courses Page</h1>
+      <section aria-labelledby="required-courses">
+        <h2 id="required-courses">Required Courses</h2>
+        <h3>Colloqium 1</h3>
+        <p>Description of Colloqium 1</p>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat. Duis aute irure dolor in
+          reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+          pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+          culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+        <h3>Colloqium 2</h3>
+        <p>Description of Colloqium 2</p>
+        <h3>Colloqium 3</h3>
+        <p>Description of Colloqium 3</p>
+        <h3>Practicum</h3>
+        <p>Description of Practicum</p>
+      </section>
+      <section aria-labelledby="supporting-courses">
+        <h2 id="supporting-courses">Supporting Courses</h2>
+        <p>
+          You will be required to take at least one three-credit supporting
+          course.
+        </p>
+        <p>Filter by your requirements below</p>
+
+        <div>
+          <label for="numGenEds">Number of Gen Eds:</label>
+          <select id="numGenEds" name="numGenEds">
+            <option value="0">Any</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+          </select>
+
+          <label for="genEd">Gen Ed Category:</label>
+          <select multiple id="genEd" name="genEd" value="">
+            <option value="" selected>Any</option>
+            <option value="FSAW">FSAW</option>
+            <option value="FSAR">FSAR</option>
+            <option value="FSOC">FSOC</option>
+            <option value="FSPW">FSPW</option>
+            <option value="DSHS">DSHS</option>
+            <option value="DSHU">DSHU</option>
+            <option value="DSNS">DSNS</option>
+            <option value="DSNL">DSNL</option>
+            <option value="DSSP">DSSP</option>
+            <option value="DVCC">DVCC</option>
+            <option value="DVUP">DVUP</option>
+            <option value="SCIS">SCIS</option>
+          </select>
+          <!-- improve aesthetics of the form entering pls I don't wanna deal with this -->
+
+          <button
+            onClick="displayCourses(
+    document.getElementById('numGenEds').value)"
+          >
+            Search...
+          </button>
+        </div>
+        <div></div>
+        <h3>Your Options:</h3>
+        <ul id="supporting-course-list">
+          <!-- supporting courses will be added here by the course_filtering.js script -->
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
+
+<script src="./course_filtering.js"></script>

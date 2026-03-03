@@ -1,0 +1,191 @@
+{
+  "supporting_courses": [
+    {
+      "name": "The New Jim Crow: African-Americans, Mass Incarceration and the Prison Industrial Complex",
+      "code": "AASP187",
+      "geneds": ["DSHS", "DVUP", "SCIS"]
+    },
+    {
+      "code": "AMST205",
+      "name": "Material Aspects of American Life",
+      "geneds": ["DSHU", "DVUP"]
+    },
+    {
+      "code": "AMST260",
+      "name": "American Culture in the Information Age",
+      "geneds": ["DSHS", "SCIS"]
+    },
+    {
+      "code": "ARCH170",
+      "name": "Design Thinking and Architecture",
+      "geneds": ["DSHU"]
+    },
+    {
+      "code": "CHSE205",
+      "name": "Disability: From Stigma and Sideshow to Mainstream and Main Street",
+      "geneds": ["DSHS", "DVUP", "SCIS"]
+    },
+    {
+      "code": "CMSC116",
+      "name": "You and I, and Generative AI",
+      "geneds": ["DSSP", "SCIS"]
+    },
+    {
+      "code": "COMM200",
+      "name": "Critical Thinking and Speaking",
+      "geneds": ["FSOC"]
+    },
+    {
+      "code": "DATA200",
+      "name": "Knowledge in Society: Science, Data, and Ethics",
+      "geneds": []
+    },
+    {
+      "code": "ENES/ENEE200",
+      "name": "Technology and Consequences: Engineering, Ethics, and Humanity",
+      "geneds": ["DSHU", "SCIS"]
+    },
+    {
+      "code": "ENES240",
+      "name": "Ethical, Policy, and Social Implications of Science and Technology",
+      "geneds": ["DSSP", "SCIS"]
+    },
+    {
+      "code": "ENGL255",
+      "name": "Literature, Science, and Technology",
+      "geneds": ["DSHU"]
+    },
+    {
+      "code": "ENGL290",
+      "name": "Introduction to Digital Studies",
+      "geneds": ["DSHU or DSSP"]
+    },
+    {
+      "code": "ENGL293",
+      "name": "Digital Writing and Content Creation",
+      "geneds": ["DSHU or DSSP"]
+    },
+    {
+      "code": "ENGL294",
+      "name": "Persuasion through Social Media",
+      "geneds": ["DSHU or DSSP"]
+    },
+    {
+      "code": "ENGL295",
+      "name": "Introduction to Digital Storytelling and Poetics",
+      "geneds": ["DSHU", "DSSP"]
+    },
+    {
+      "code": "ENMA201",
+      "name": "Bigger, Faster, Better: The Quest for Absolute Technology",
+      "geneds": ["DSNS", "SCIS"]
+    },
+    {
+      "code": "GEOG140",
+      "name": "Natural Disasters: Earthquakes, Floods, and Fires",
+      "geneds": ["DSNS", "SCIS"]
+    },
+    {
+      "code": "GEOG201",
+      "name": "Geography of Environmental Systems",
+      "geneds": ["DSNL"]
+    },
+    {
+      "code": "IMDM150",
+      "name": "Digital Media Theory and Culture",
+      "geneds": ["DSHU"]
+    },
+    {
+      "code": "JOUR130",
+      "name": "Self-Presentation in the Age of YouTube",
+      "geneds": ["FSOC"]
+    },
+    {
+      "code": "JOUR175",
+      "name": "Media Literacy",
+      "geneds": ["DSSP", "DVUP"]
+    },
+    {
+      "code": "JOUR282",
+      "name": "Beyond Facebook: How Social Media are Transforming Society, Culture, Business and Politics",
+      "geneds": ["DSHU", "SCIS"]
+    },
+    {
+      "code": "JOUR289",
+      "name": "Information 3.0: Exploring Technological Tools",
+      "geneds": ["DSSP", "SCIS"]
+    },
+    {
+      "code": "LARC162",
+      "name": "Environmental Justice: Same World, Different Built Environment",
+      "geneds": ["DSHS", "DVUP", "SCIS"]
+    },
+    {
+      "code": "PHIL100",
+      "name": "Introduction to Philosophy",
+      "geneds": ["DSHU"]
+    },
+    {
+      "code": "PHIL140",
+      "name": "Contemporary Moral Issues",
+      "geneds": ["DSHU"]
+    },
+    {
+      "code": "PHIL202",
+      "name": "Know Thyself: Wisdom Through Cognitive Science",
+      "geneds": ["DSHS or DSHU", "SCIS"]
+    },
+    {
+      "code": "PHIL203",
+      "name": "The Rights and Wrongs of Killing People",
+      "geneds": ["DSHU", "SCIS"]
+    },
+    { "code": "PHIL211", "name": "AI & ETHICS", "geneds": ["DSSP"] },
+    {
+      "code": "PHIL220",
+      "name": "Bioethics: Regulating Right and Wrong",
+      "geneds": ["DSHU", "DSSP"]
+    },
+    {
+      "code": "PHIL245",
+      "name": "Political and Social Philosophy I",
+      "geneds": ["DSHU"]
+    },
+    {
+      "code": "PHIL271",
+
+      "name": "Symbolic Logic",
+      "geneds": ["FSAR"]
+    },
+    {
+      "code": "PHYS137",
+      "name": "The Quantum Wave: Understanding the Potential Impact of Quantum Information on Society",
+      "geneds": ["DSNS", "SCIS"]
+    },
+    {
+      "code": "PLCY215",
+      "name": "Innovation and Social Change: Creating Change for Good",
+      "geneds": ["DSSP"]
+    },
+    {
+      "code": "PLCY240",
+      "name": "Ethical, Policy and Social Implications of Science and Technology",
+      "geneds": ["DSSP", "SCIS"]
+    },
+    {
+      "code": "SOCY200",
+      "name": "Innovation, Exploration and the Evolution of Human Societies",
+      "geneds": ["DSHS", "SCIS"]
+    },
+    {
+      "code": "SOCY241",
+      "name": "Inequality in American Society",
+      "geneds": ["DSHS", "DVUP"]
+    },
+    {
+      "code": "WGSS115",
+      "name": "Gender, Race and Computing",
+      "geneds": ["DSSP", "DVUP"]
+    }
+  ]
+}

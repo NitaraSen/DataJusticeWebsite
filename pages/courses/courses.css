@@ -1,0 +1,26 @@
+#genEd {
+    box-sizing: border-box;
+    width: 20vw;
+    height:13em ;
+    color: black;
+}
+
+#supporting-course-list{
+    list-style-type: none;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+#supporting-course-list li{
+    background-color: #f0f0f0;
+    margin: 5px 5px;
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#supporting-course-list li:hover{
+    background-color: #d4dc89;
+}
