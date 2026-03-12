@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@universityofmaryland/web-components-library": "^1.17.19"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}

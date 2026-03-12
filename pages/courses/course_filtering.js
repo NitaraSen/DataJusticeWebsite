@@ -2,12 +2,10 @@
 //The purpose of this program is to filter through courses based on the user's selection for
 //number of gen-ed requirements and specific gen ed requirements.
 
-displayCourses(0);
-
 // this retrieves courses from the courses.json file and filters them
-// based on the number of minimum gen-eds and specific gen-ed requirements
+// based on the number of gen-eds and specific gen-ed requirements
 // TODO: does not currently differentiate between AND and OR gen-edrequirements, will need to add this functionality in the future
-function filterCourses(numGenEds, genEdRequirements) {
+function filterCourses(numGenEds, genEdRequirements, searchTerm) {
   const filterPromise = new Promise((resolve, reject) => {
     fetch("../../data/courses.json")
       .then((response) => {
@@ -23,10 +21,15 @@ function filterCourses(numGenEds, genEdRequirements) {
               }
             });
           });
-          return (
+          const matchesGenEdFilter =
             (genEdRequirements[0] == "" || hasCourses) &&
-            course.geneds.length >= numGenEds
-          );
+            (numGenEds == 0 || course.geneds.length == numGenEds);
+          const matchesSearch =
+            searchTerm === "" ||
+            course.name.toLowerCase().includes(searchTerm) ||
+            course.code.toLowerCase().includes(searchTerm) ||
+            course.geneds.some((g) => g.toLowerCase().includes(searchTerm));
+          return matchesGenEdFilter && matchesSearch;
         });
         resolve(filteredCourses);
       })
@@ -38,20 +41,18 @@ function filterCourses(numGenEds, genEdRequirements) {
 }
 
 async function displayCourses() {
-  displayCourses(
-    document.getElementById("numGenEds").value,
-    document.getElementById("genEd").value,
-  );
-}
+  const activeNumGenEdBtn = document.querySelector("#numGenEds-group .filter-btn--active");
+  const numGenEds = activeNumGenEdBtn ? Number(activeNumGenEdBtn.dataset.value) : 0;
 
-async function displayCourses(numGenEds) {
-  const genEdReqs = document.getElementById("genEd");
-  let genEdRequirements = Array.from(genEdReqs.selectedOptions, (o) => o.value);
-  console.log(genEdRequirements);
+  const activeGenEdBtns = document.querySelectorAll("#genEd-group .filter-btn--active");
+  const genEdRequirements = Array.from(activeGenEdBtns, (btn) => btn.dataset.value);
+
+  const searchTerm = document.getElementById("course-search").value.toLowerCase().trim();
 
   const list = document.getElementById("supporting-course-list");
   list.innerHTML = "";
-  await filterCourses(numGenEds, genEdRequirements)
+
+  await filterCourses(numGenEds, genEdRequirements, searchTerm)
     .then((courses) => {
       courses.forEach((course) => {
         //creating the list item for the course
@@ -86,3 +87,42 @@ async function displayCourses(numGenEds) {
       console.error("Error filtering courses:", error);
     });
 }
+
+function handleNumGenEdsClick(clickedBtn) {
+  document.querySelectorAll("#numGenEds-group .filter-btn").forEach((btn) => {
+    btn.classList.remove("filter-btn--active");
+  });
+  clickedBtn.classList.add("filter-btn--active");
+  displayCourses();
+}
+
+function handleGenEdClick(clickedBtn) {
+  const anyBtn = document.querySelector("#genEd-group [data-value='']");
+
+  if (clickedBtn === anyBtn) {
+    document.querySelectorAll("#genEd-group .filter-btn").forEach((btn) => {
+      btn.classList.remove("filter-btn--active");
+    });
+    anyBtn.classList.add("filter-btn--active");
+  } else {
+    anyBtn.classList.remove("filter-btn--active");
+    clickedBtn.classList.toggle("filter-btn--active");
+
+    // If nothing active, fall back to "Any"
+    if (document.querySelectorAll("#genEd-group .filter-btn--active").length === 0) {
+      anyBtn.classList.add("filter-btn--active");
+    }
+  }
+  displayCourses();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("#numGenEds-group .filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => handleNumGenEdsClick(btn));
+  });
+  document.querySelectorAll("#genEd-group .filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => handleGenEdClick(btn));
+  });
+  document.getElementById("course-search").addEventListener("input", () => displayCourses());
+  displayCourses();
+});

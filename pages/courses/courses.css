@@ -1,26 +1,86 @@
-#genEd {
-    box-sizing: border-box;
-    width: 20vw;
-    height:13em ;
-    color: black;
-}
-
 #supporting-course-list{
     list-style-type: none;
     display: grid;
     justify-items: center;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 0;
 }
 
 #supporting-course-list li{
     background-color: #f0f0f0;
-    margin: 5px 5px;
     width: 100%;
-    padding: 5px;
+    padding: 10px;
     border-radius: 5px;
     box-sizing: border-box;
 }
 
 #supporting-course-list li:hover{
     background-color: #d4dc89;
+}
+
+.filter-and-results {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.filter-section {
+    margin-bottom: 1.5rem;
+}
+
+#course-search {
+    display: block;
+    width: 100%;
+    margin: 6px 0 16px;
+    padding: 6px 10px;
+    border: 2px solid #555;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+}
+
+.filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+}
+
+.filter-btn {
+    padding: 6px 14px;
+    border: 2px solid #555;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #333;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-btn:hover {
+    background-color: #e8e8e8;
+}
+
+.filter-btn--active {
+    background-color: #333;
+    color: #ffffff;
+    border-color: #333;
+}
+
+.filter-btn--active:hover {
+    background-color: #555;
+    border-color: #555;
+}
+
+@media (max-width: 600px) {
+    .filter-and-results {
+        grid-template-columns: 1fr;
+    }
+
+    #supporting-course-list {
+        grid-template-columns: 1fr;
+    }
 }

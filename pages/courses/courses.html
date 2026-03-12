@@ -1,13 +1,26 @@
 <!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="courses.css" />
     <title>Document</title>
-    <link rel="icon" type="image/png" href="http://example.com/myicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://designsystem.umd.edu/path-to-styles.css"
+    />
   </head>
+  <script src="../node_modules/@universityofmaryland/web-components-library/dist/cdn.js"></script>
+  <script src="../UMDstyle.js"></script>
+  <!-- <script>
+        window.onload = function() {
+            console.log('The entire page, including images, has loaded!');
+            // Your code here
+        };
+     </script> -->
   <body>
+    <umd-header></umd-header>
     <nav aria-label="Main Navigation">
       <ul>
         <li><a href="../AboutUs/aboutus.html">About Us</a></li>
@@ -18,73 +31,93 @@
     </nav>
     <main aria-label="Courses Page">
       <h1>Courses Page</h1>
+      <h2>Overview</h2>
+      <p>
+        As a Data Justice scholar, you will complete a fifteen-credit program
+        including three colloquiums (semesters 1-3), and one practicum (semester
+        4). The colloquiums focus on topics including the digital divide,
+        digital identities, and information justice, and the practicum is in
+        service learning. You will also take a course on algorithmic bias,
+        INST204S, along with a choice of one supporting course
+      </p>
       <section aria-labelledby="required-courses">
         <h2 id="required-courses">Required Courses</h2>
-        <h3>Colloqium 1</h3>
+        <h3>Colloqiums (CPDJXXX) : 3 courses, one-credit each</h3>
         <p>Description of Colloqium 1</p>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-          aliquip ex ea commodo consequat. Duis aute irure dolor in
-          reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-          pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-          culpa qui officia deserunt mollit anim id est laborum.
+          A colloquium is a seminar-style course that focuses on discussion and group projects. 
+          Each colloqium course involves one semester-long project that is expected to increase in
+          complexity and depth as you progress through the program.
         </p>
-        <h3>Colloqium 2</h3>
-        <p>Description of Colloqium 2</p>
+        <p></p>
+          The weekly schedule involves reading the assigned book/article then meeting once a week
+          with your Data Justice cohort to complete activities related to the readings. This class prioritizes 
+          participation and reflection on the infromation and arguments in the text within homework and classwork.
+
+        </p>
+        <h3>Designing Fair Systems (INST204S) : 1 course, three-credits</h3>
+        <p>Known as Designing Fair Systems, is a three credit course designed to introduce students to the way values are 
+          built into automated decision-making systems. Taught by Professor Pamela Duffy, this course is great both for
+           students entering the tech field and entering the world in general. There is so much value in learning about 
+           these systems that are permeating in every aspect of our lives, and Professor Duffy does well to show why. 
+           With focuses on “fairness and policing, accountability and self-driving cars, and transparency and social
+           media moderation,” you’ll find yourself frequently deep in thought in this unique and exciting course. 
+          Readings vary, but tend to be from academic journals and news articles, along with the occasional YouTube video.</p>
         <h3>Colloqium 3</h3>
         <p>Description of Colloqium 3</p>
         <h3>Practicum</h3>
         <p>Description of Practicum</p>
       </section>
       <section aria-labelledby="supporting-courses">
-        <h2 id="supporting-courses">Supporting Courses</h2>
+        <h3 id="supporting-courses">Supporting Courses: 1 course, three-credits</h3>
         <p>
+          For the supporting course requirement, you must choose one of the following , each of which teaches different, but relevant,
+          course matter, separate from the Scholars program. Through these courses, you can simultaneously
+          fulfill your supporting course requirement and a general education requirement- consult your
+          degree audit as you pick your supporting course.
+
           You will be required to take at least one three-credit supporting
           course.
         </p>
-        <p>Filter by your requirements below</p>
+        <h3> Special Note for Engineer Majors:</h3>
+        <p> ENES 200 is a REQUIRED COURSE for your major. You can cross list it to fulfill both your Major and Data Justice Requirements </p>
+        <div class="filter-and-results">
+          <div class="filter-section">
+            <h3>Filter by your requirements below</h3>
+            <label for="course-search"><strong>Search:</strong></label>
+            <input type="text" id="course-search" placeholder="Title, code, or gen ed..." />
+            <p id="label-num-geneds"><strong>Number of Gen Eds:</strong></p>
+            <div class="filter-group" role="group" aria-labelledby="label-num-geneds" id="numGenEds-group">
+              <button class="filter-btn filter-btn--active" data-value="0">Any</button>
+              <button class="filter-btn" data-value="1">1</button>
+              <button class="filter-btn" data-value="2">2</button>
+              <button class="filter-btn" data-value="3">3</button>
+            </div>
 
-        <div>
-          <label for="numGenEds">Number of Gen Eds:</label>
-          <select id="numGenEds" name="numGenEds">
-            <option value="0">Any</option>
-            <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3">3</option>
-          </select>
-
-          <label for="genEd">Gen Ed Category:</label>
-          <select multiple id="genEd" name="genEd" value="">
-            <option value="" selected>Any</option>
-            <option value="FSAW">FSAW</option>
-            <option value="FSAR">FSAR</option>
-            <option value="FSOC">FSOC</option>
-            <option value="FSPW">FSPW</option>
-            <option value="DSHS">DSHS</option>
-            <option value="DSHU">DSHU</option>
-            <option value="DSNS">DSNS</option>
-            <option value="DSNL">DSNL</option>
-            <option value="DSSP">DSSP</option>
-            <option value="DVCC">DVCC</option>
-            <option value="DVUP">DVUP</option>
-            <option value="SCIS">SCIS</option>
-          </select>
-          <!-- improve aesthetics of the form entering pls I don't wanna deal with this -->
-
-          <button
-            onClick="displayCourses(
-    document.getElementById('numGenEds').value)"
-          >
-            Search...
-          </button>
+            <p id="label-gened"><strong>Gen Ed Category:</strong></p>
+            <div class="filter-group" role="group" aria-labelledby="label-gened" id="genEd-group">
+              <button class="filter-btn filter-btn--active" data-value="">Any</button>
+              <button class="filter-btn" data-value="FSAW">FSAW</button>
+              <button class="filter-btn" data-value="FSAR">FSAR</button>
+              <button class="filter-btn" data-value="FSOC">FSOC</button>
+              <button class="filter-btn" data-value="FSPW">FSPW</button>
+              <button class="filter-btn" data-value="DSHS">DSHS</button>
+              <button class="filter-btn" data-value="DSHU">DSHU</button>
+              <button class="filter-btn" data-value="DSNS">DSNS</button>
+              <button class="filter-btn" data-value="DSNL">DSNL</button>
+              <button class="filter-btn" data-value="DSSP">DSSP</button>
+              <button class="filter-btn" data-value="DVCC">DVCC</button>
+              <button class="filter-btn" data-value="DVUP">DVUP</button>
+              <button class="filter-btn" data-value="SCIS">SCIS</button>
+            </div>
+          </div>
+          <div class="results-section">
+            <h3>Your Options:</h3>
+            <ul id="supporting-course-list">
+              <!-- supporting courses will be added here by the course_filtering.js script -->
+            </ul>
+          </div>
         </div>
-        <div></div>
-        <h3>Your Options:</h3>
-        <ul id="supporting-course-list">
-          <!-- supporting courses will be added here by the course_filtering.js script -->
-        </ul>
       </section>
     </main>
   </body>
