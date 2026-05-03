@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Project · Data Justice</title>
+    <link rel="stylesheet" href="./styles/general.css" />
+    <link rel="stylesheet" href="./styles/nav.css" />
+    <script type="module" src="./scripts/add-project.ts"></script>
+  </head>
+  <body>
+    <h1>Add New Project</h1>
+    <button id="sign-in-google">Sign In With Google</button>
+    <p id="auth-status" role="status" aria-live="polite">
+      Please sign in with your UMD email to add your project.
+    </p>
+    <form id="add-project-form" hidden>
+      <label for="course">Course:</label>
+      <select id="course" name="course" required>
+        <option value="">Select a course</option>
+        <option value="CPDJ101">CPDJ101</option>
+        <option value="CPDJ102">CPDJ102</option>
+        <option value="Practicum">Practicum</option>
+      </select>
+
+      <label for="year">Year:</label>
+      <input type="number" id="year" name="year" min="2000" max="2100" required />
+
+      <label for="title">Project Title:</label>
+      <input type="text" id="title" name="title" required />
+
+      <label for="description">Description:</label>
+      <textarea id="description" name="description" required></textarea>
+
+      <label for="names">Student Names (comma-separated):</label>
+      <input
+        type="text"
+        id="names"
+        name="names"
+        placeholder="Alice Smith, Bob Jones"
+        required
+      />
+
+      <label for="categories">Categories (comma-separated):</label>
+      <input
+        type="text"
+        id="categories"
+        name="categories"
+        placeholder="Software, Outreach"
+      />
+
+      <label for="attachURL">Attachment URLs (comma-separated):</label>
+      <input
+        type="text"
+        id="attachURL"
+        name="attachURL"
+        placeholder="https://..., https://..."
+      />
+
+      <button type="submit">Submit Project</button>
+    </form>
+    <p id="form-status" role="status" aria-live="polite"></p>
+  </body>
+</html>

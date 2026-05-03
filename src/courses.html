@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coursework · Data Justice</title>
+    <link rel="stylesheet" href="./styles/general.css" />
+    <link rel="stylesheet" href="./styles/nav.css" />
+    <link rel="stylesheet" href="./styles/courses.css" />
+    <link rel="stylesheet" href="https://designsystem.umd.edu/path-to-styles.css" />
+    <script src="https://unpkg.com/@universityofmaryland/web-components-library/dist/cdn.js"></script>
+    <script type="module" src="./scripts/courses.js"></script>
+  </head>
+  <body>
+    <umd-header></umd-header>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="./index.html">About Us</a></li>
+        <li><a href="./courses.html">Coursework</a></li>
+        <li><a href="./events.html">Events</a></li>
+        <li><a href="./projects.html">Projects</a></li>
+      </ul>
+    </nav>
+    <main aria-label="Courses Page">
+      <h1>Coursework</h1>
+      <h2>Overview</h2>
+      <p>
+        As a Data Justice scholar, you will complete a fifteen-credit program including three
+        colloquiums (semesters 1-3), and one practicum (semester 4). The colloquiums focus on topics
+        including the digital divide, digital identities, and information justice, and the practicum
+        is in service learning. You will also take a course on algorithmic bias, INST204S, along with
+        a choice of one supporting course.
+      </p>
+      <section aria-labelledby="required-courses">
+        <h2 id="required-courses">Required Courses</h2>
+        <h3>Colloquiums (CPDJXXX): 3 courses, one-credit each</h3>
+        <p>Description of Colloquium 1</p>
+        <p>
+          A colloquium is a seminar-style course that focuses on discussion and group projects. Each
+          colloquium course involves one semester-long project that is expected to increase in
+          complexity and depth as you progress through the program.
+        </p>
+        <p>
+          The weekly schedule involves reading the assigned book/article then meeting once a week
+          with your Data Justice cohort to complete activities related to the readings. This class
+          prioritizes participation and reflection on the information and arguments in the text
+          within homework and classwork.
+        </p>
+        <section aria-labelledby="required-books">
+          <h4 id="required-books">Required Books</h4>
+          <p>These are the books you will be reading in segments throughout each semester.</p>
+          <section aria-labelledby="book-atlas">
+            <h5 id="book-atlas">
+              Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence
+            </h5>
+            <p>
+              Kate Crawford claims that "the creation of AI systems depends on exploiting energy,
+              resources, labor, and people's data at scale."
+            </p>
+            <a
+              href="https://www.sciencedirect.com/science/article/pii/S0004370222001072"
+              target="_blank"
+              >Quote Source</a
+            >
+            <img
+              src="https://m.media-amazon.com/images/I/51n85acA26L._SY522_.jpg"
+              alt="Atlas of AI book cover"
+            />
+          </section>
+          <section aria-labelledby="book-feminism">
+            <h5 id="book-feminism">Data Feminism</h5>
+            <p>
+              Catherine D'Ignazio and Lauren Klein explore thinking about data science and data
+              ethics through the lens of intersectional feminism.
+            </p>
+            <img
+              src="https://mit-press-new-us.imgix.net/covers/9780262547185.jpg?auto=format&w=260&dpr=2&q=80"
+              alt="Data Feminism book cover"
+            />
+          </section>
+        </section>
+        <h3>Designing Fair Systems (INST204S): 1 course, three-credits</h3>
+        <p>
+          Known as Designing Fair Systems, this is a three-credit course designed to introduce
+          students to the way values are built into automated decision-making systems. Taught by
+          Professor Pamela Duffy, this course is great both for students entering the tech field and
+          entering the world in general. There is so much value in learning about these systems that
+          are permeating in every aspect of our lives, and Professor Duffy does well to show why.
+          With focuses on "fairness and policing, accountability and self-driving cars, and
+          transparency and social media moderation," you'll find yourself frequently deep in thought
+          in this unique and exciting course. Readings vary, but tend to be from academic journals
+          and news articles, along with the occasional YouTube video.
+        </p>
+        <h3>Practicum (???): three credits</h3>
+        <p>
+          The Practicum is your chance to apply the skills you've learned throughout your Data
+          Justice journey. The tasks for the practicum can vary widely.
+        </p>
+      </section>
+      <section aria-labelledby="supporting-courses">
+        <h3 id="supporting-courses">Supporting Courses: 1 course, three-credits</h3>
+        <p>
+          For the supporting course requirement, you must choose one of the following, each of which
+          teaches different but relevant course matter, separate from the Scholars program. Through
+          these courses, you can simultaneously fulfill your supporting course requirement and a
+          general education requirement — consult your degree audit as you pick your supporting
+          course. You will be required to take at least one three-credit supporting course.
+        </p>
+        <h3>Special Note for Engineer Majors:</h3>
+        <p>
+          ENES 200 is a REQUIRED COURSE for your major. You can cross-list it to fulfill both your
+          Major and Data Justice Requirements.
+        </p>
+        <div class="filter-and-results">
+          <div class="filter-section">
+            <h3>Filter by your requirements below</h3>
+            <label for="course-search"><strong>Search:</strong></label>
+            <input
+              type="text"
+              id="course-search"
+              placeholder="Title, code, or gen ed..."
+            />
+            <p id="label-num-geneds"><strong>Number of Gen Eds:</strong></p>
+            <div
+              class="filter-group"
+              role="group"
+              aria-labelledby="label-num-geneds"
+              id="numGenEds-group"
+            >
+              <button class="filter-btn filter-btn--active" data-value="0">Any</button>
+              <button class="filter-btn" data-value="1">1</button>
+              <button class="filter-btn" data-value="2">2</button>
+              <button class="filter-btn" data-value="3">3</button>
+            </div>
+            <p id="label-gened"><strong>Gen Ed Category:</strong></p>
+            <div class="filter-group" role="group" aria-labelledby="label-gened" id="genEd-group">
+              <button class="filter-btn filter-btn--active" data-value="">Any</button>
+              <button class="filter-btn" data-value="FSAW">FSAW</button>
+              <button class="filter-btn" data-value="FSAR">FSAR</button>
+              <button class="filter-btn" data-value="FSOC">FSOC</button>
+              <button class="filter-btn" data-value="FSPW">FSPW</button>
+              <button class="filter-btn" data-value="DSHS">DSHS</button>
+              <button class="filter-btn" data-value="DSHU">DSHU</button>
+              <button class="filter-btn" data-value="DSNS">DSNS</button>
+              <button class="filter-btn" data-value="DSNL">DSNL</button>
+              <button class="filter-btn" data-value="DSSP">DSSP</button>
+              <button class="filter-btn" data-value="DVCC">DVCC</button>
+              <button class="filter-btn" data-value="DVUP">DVUP</button>
+              <button class="filter-btn" data-value="SCIS">SCIS</button>
+            </div>
+          </div>
+          <div class="results-section">
+            <h3>Your Options:</h3>
+            <ul id="supporting-course-list">
+              <!-- supporting courses will be added here by scripts/courses.js -->
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+nav[aria-label="Main Navigation"] {
+  width: 100%;
+  background-color: #511111;
+  margin: 0;
+  padding: 0;
+}
+
+nav[aria-label="Main Navigation"] ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+nav[aria-label="Main Navigation"] ul li {
+  flex: 1;
+  text-align: center;
+}
+
+nav[aria-label="Main Navigation"] ul li a {
+  display: block;
+  padding: 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bolder;
+}
+
+nav[aria-label="Main Navigation"] ul li a:hover {
+  background-color: #ec470c;
+  color: #333;
+}
